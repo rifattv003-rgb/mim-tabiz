@@ -1,0 +1,22 @@
+{
+  "name": "mim-tabiz",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion render src/index.ts MimTabiz out/mim-tabiz.mp4 --codec=h264 --crf=20",
+    "still": "remotion still src/index.ts CharacterSheet out/characters.png --frame=30",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.261",
+    "@remotion/google-fonts": "4.0.261",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.261"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.3",
+    "typescript": "5.5.4"
+  }
+}
